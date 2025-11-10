@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # QuickSort Visualiser
 
 A simple Python project that visualises the QuickSort algorithm step by step using **Matplotlib**.
@@ -20,3 +21,7 @@ A simple Python project that visualises the QuickSort algorithm step by step usi
 git clone https://github.com/yourusername/QuickSort_visualiser.git
 pip install -r requirements.txt
 python main.py
+=======
+# Quick_Sort_Visualiser
+Step by step visualisation of Quick Sort algorithm
+>>>>>>> 7fa486b863548b77bb12d808efe86f535258a02c
